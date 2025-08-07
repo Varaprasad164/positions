@@ -1,0 +1,126 @@
+.vara{
+    
+}
+.prasad{
+    display: inline-block;
+    font-size: 25px;
+    
+}
+.varaprasad{
+    display: inline-block;
+    font-size: 25px;
+    padding-left: 900px;
+}
+.container{
+    /* background: 1px solid black; */
+    position:relative;
+}
+img{
+    width: 100%;
+    
+}
+h3{
+    position: absolute;
+    top: 250px;
+    left: 500px;
+    color: aliceblue;
+    font-size: 50px;
+    
+}
+span{
+    color: antiquewhite;
+    background-color:black;
+    padding: 15px;
+}
+.parent{
+    /* border: 2px solid red; */
+    
+    
+}
+.parent1{
+    /* border: 2px solid red; */
+    
+    
+}
+.child{
+    /* border: 2px solid blue; */
+    
+    
+}
+.child1{
+    display: inline-block;
+    /* border: 2px solid black; */
+    position: relative;
+    width: 250px;
+    margin: 25px 25px 25px 25px;
+    
+}
+img{
+    width: 100%;
+    display: block;
+}
+p{
+    position: absolute;
+    margin: 0px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    top: 0px;
+}
+.child2{
+    display: inline-block;
+    /* border: 2px solid black; */
+    position: relative;
+    width: 250px;
+    margin: 25px 25px 25px 25px;
+    
+}
+img{
+    width: 100%;
+    display: block;
+}
+p{
+    position: absolute;
+    margin: 0px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    top: 0px;
+}.child3{
+    display: inline-block;
+    /* border: 2px solid black; */
+    position: relative;
+    width: 250px;
+    margin: 25px 25px 25px 25px;
+}
+img{
+    width: 100%;
+    display: block;
+}
+p{
+    position: absolute;
+    margin: 0px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    top: 0px;
+}.child4{
+    display: inline-block;
+    /* border: 2px solid black; */
+    position: relative;
+    width: 250px;
+    margin: 25px 25px 25px 25px;
+}
+img{
+    width: 100%;
+    display: block;
+}
+p{
+    position: absolute;
+    margin: 0px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    top: 0px;
+}
+
